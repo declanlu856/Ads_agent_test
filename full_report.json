@@ -1,0 +1,375 @@
+{
+  "text_report": {
+    "section": "文案分析报告",
+    "overall_score": 77.0,
+    "dimensions": {
+      "attractiveness": {
+        "score": 85,
+        "comment": "文案以简短有力的句子开头，吸引了受众的注意力，并通过情感共鸣和好奇心缺口激发兴趣。",
+        "level": "good",
+        "sub_scores": {
+          "hook_strength": 90,
+          "emotional_appeal": 85,
+          "curiosity_gap": 80
+        }
+      },
+      "clarity": {
+        "score": 70,
+        "comment": "文案传达的信息较为模糊，缺乏具体的产品或服务信息，但语言简洁明了。",
+        "level": "acceptable",
+        "sub_scores": {
+          "message_focus": 60,
+          "readability": 80,
+          "logical_flow": 70
+        }
+      },
+      "persuasiveness": {
+        "score": 65,
+        "comment": "文案缺乏明确的价值主张和行动号召，未能有效促使受众采取行动。",
+        "level": "acceptable",
+        "sub_scores": {
+          "value_proposition": 60,
+          "cta_effectiveness": 60,
+          "urgency": 75
+        }
+      },
+      "brand_consistency": {
+        "score": 75,
+        "comment": "语调统一且具有一定的品牌调性，但缺乏明显的品牌差异化。",
+        "level": "good",
+        "sub_scores": {
+          "tone_of_voice": 80,
+          "brand_alignment": 75,
+          "differentiation": 70
+        }
+      },
+      "language_quality": {
+        "score": 90,
+        "comment": "文案语言简洁且富有创意，语法和拼写无误。",
+        "level": "good",
+        "sub_scores": {
+          "grammar_spelling": 100,
+          "conciseness": 90,
+          "creativity": 80
+        }
+      }
+    },
+    "issues": [
+      "缺乏具体的产品或服务信息",
+      "缺少明确的行动号召"
+    ],
+    "suggestions": [
+      "增加具体的产品或服务信息以增强信息传达的清晰度",
+      "在文案中加入明确的行动号召以提高说服力"
+    ]
+  },
+  "image_report": {
+    "section": "图片分析报告",
+    "overall_score": 75.0,
+    "dimensions": {
+      "visual_quality": {
+        "score": 80,
+        "comment": "图像清晰度较高，分辨率适中，噪点较少。",
+        "level": "good",
+        "sub_scores": {
+          "sharpness": 78,
+          "resolution_adequacy": 80,
+          "noise_artifacts": 82
+        }
+      },
+      "color_design": {
+        "score": 70,
+        "comment": "色彩和谐度较好，品牌色使用合理，但对比度略显不足。",
+        "level": "acceptable",
+        "sub_scores": {
+          "palette_harmony": 75,
+          "brand_color_usage": 80,
+          "contrast_vibrancy": 65
+        }
+      },
+      "composition_layout": {
+        "score": 68,
+        "comment": "视觉层级清晰，焦点突出，但留白运用稍显不足。",
+        "level": "acceptable",
+        "sub_scores": {
+          "visual_hierarchy": 70,
+          "balance_symmetry": 68,
+          "focal_point": 75,
+          "whitespace_usage": 60
+        }
+      },
+      "brand_elements": {
+        "score": 85,
+        "comment": "Logo 位置明显，品牌一致性好，产品展示突出。",
+        "level": "good",
+        "sub_scores": {
+          "logo_visibility": 90,
+          "brand_consistency": 85,
+          "product_prominence": 80
+        }
+      },
+      "creative_effectiveness": {
+        "score": 72,
+        "comment": "创意较新颖，情感冲击力适中，信息传达清晰。",
+        "level": "acceptable",
+        "sub_scores": {
+          "originality": 70,
+          "emotional_impact": 70,
+          "message_clarity": 75,
+          "target_relevance": 73
+        }
+      }
+    },
+    "visual_elements": [
+      {
+        "element": "人物",
+        "position": "左侧",
+        "role": "主视觉焦点"
+      },
+      {
+        "element": "饮料瓶",
+        "position": "左下",
+        "role": "产品展示"
+      },
+      {
+        "element": "文字",
+        "position": "右侧",
+        "role": "信息传达"
+      }
+    ],
+    "style": {
+      "overall_style": "现代",
+      "color_palette": [
+        "红色",
+        "白色",
+        "黑色"
+      ],
+      "mood": "活泼"
+    },
+    "issues": [
+      "对比度不足",
+      "留白运用不足"
+    ],
+    "suggestions": [
+      "增强对比度",
+      "合理增加留白"
+    ],
+    "traditional_cv_scores": {
+      "sharpness": 78.1,
+      "color_harmony": 64.5,
+      "lighting_quality": 77.5,
+      "composition": 65.1,
+      "copy_readability": 100.0,
+      "sharpness_detail": {
+        "laplacian_variance": 951.96,
+        "brenner_gradient": 612.79
+      },
+      "color_detail": {
+        "dominant_hues_opencv": [
+          14.9,
+          177.4,
+          2.2,
+          9.0,
+          91.7
+        ],
+        "mean_saturation": 36.5,
+        "saturation_std": 53.4
+      },
+      "lighting_detail": {
+        "mean_brightness": 201.1,
+        "std_brightness": 51.9,
+        "histogram_entropy": 5.809999942779541,
+        "overexposed_pct": 3.2,
+        "underexposed_pct": 0.1
+      },
+      "composition_detail": {
+        "thirds_energy_ratio": 0.207,
+        "center_energy_ratio": 0.243,
+        "balance_lr": 0.604,
+        "balance_tb": 0.783
+      }
+    }
+  },
+  "video_report": {
+    "section": "视频分析报告",
+    "overall_score": 78.0,
+    "visual_content": {
+      "score": 85,
+      "comment": "视频的视觉内容整体表现良好，色彩运用统一且符合品牌调性，产品展示清晰且具吸引力。",
+      "level": "good",
+      "sub_scores": {
+        "frame_quality": {
+          "score": 90,
+          "comment": "关键帧清晰，色彩表现出色，细节丰富。"
+        },
+        "color_usage": {
+          "score": 85,
+          "comment": "色彩风格统一，温暖的色调契合品牌形象。"
+        },
+        "composition": {
+          "score": 80,
+          "comment": "构图合理，视觉焦点明确，突出产品和情感氛围。"
+        },
+        "brand_presentation": {
+          "score": 80,
+          "comment": "品牌元素呈现自然，产品和品牌色彩露出效果良好。"
+        },
+        "product_display": {
+          "score": 90,
+          "comment": "产品展示清晰且具吸引力，成功吸引观众注意力。"
+        }
+      }
+    },
+    "temporal_structure": {
+      "score": 75,
+      "comment": "视频节奏把控较好，开头吸引力强，叙事结构清晰，但转场稍显生硬。",
+      "level": "good",
+      "sub_scores": {
+        "pacing_rhythm": {
+          "score": 80,
+          "comment": "节奏适中，能保持观众的注意力。"
+        },
+        "narrative_structure": {
+          "score": 75,
+          "comment": "叙事结构清晰，开头、发展和高潮部分明确。"
+        },
+        "transition_smoothness": {
+          "score": 70,
+          "comment": "部分转场略显生硬，影响流畅度。"
+        },
+        "opening_hook": {
+          "score": 85,
+          "comment": "开头吸引力强，成功抓住观众注意力。"
+        },
+        "cta_timing": {
+          "score": 65,
+          "comment": "CTA时机稍显仓促，未能充分引导观众行动。"
+        }
+      }
+    },
+    "audio_layer": {
+      "score": 70,
+      "comment": "音频层次表现一般，背景音乐适配度较好，但音量平衡有待改善。",
+      "level": "acceptable",
+      "sub_scores": {
+        "bgm_fitness": {
+          "score": 75,
+          "comment": "背景音乐与画面和品牌调性较为匹配。"
+        },
+        "voiceover_clarity": {
+          "score": 70,
+          "comment": "旁白清晰度一般，语速适中。"
+        },
+        "audio_visual_sync": {
+          "score": 70,
+          "comment": "音画同步性尚可，但有提升空间。"
+        },
+        "volume_balance": {
+          "score": 65,
+          "comment": "音量平衡欠佳，背景音乐稍显突出。"
+        }
+      }
+    },
+    "emotion_perception": {
+      "score": 80,
+      "comment": "情感引导有效，品牌记忆度高，能引起观众共鸣。",
+      "level": "good",
+      "sub_scores": {
+        "emotional_arc": {
+          "score": 80,
+          "comment": "有效构建情感曲线，观众能感受到温暖和愉悦。"
+        },
+        "brand_recall": {
+          "score": 85,
+          "comment": "品牌记忆度高，观众能轻松记住品牌。"
+        },
+        "memorability": {
+          "score": 75,
+          "comment": "有一些令人印象深刻的画面，但台词记忆点不强。"
+        },
+        "audience_fit": {
+          "score": 85,
+          "comment": "内容风格适合目标受众，能引起共鸣。"
+        },
+        "cta_effectiveness": {
+          "score": 75,
+          "comment": "行动号召力尚可，但未能充分激发观众行动。"
+        }
+      }
+    },
+    "issues": [
+      "部分转场略显生硬，影响流畅度。",
+      "CTA时机稍显仓促，未能充分引导观众行动。"
+    ],
+    "suggestions": [
+      "优化转场效果，使场景切换更加自然流畅。",
+      "调整CTA时机和方式，以更好地引导观众采取行动。"
+    ]
+  },
+  "summary": {
+    "section": "综合总览",
+    "sections_analyzed": [
+      "文案",
+      "图片",
+      "视频"
+    ],
+    "section_scores": {
+      "文案": 77.0,
+      "图片": 75.0,
+      "视频": 78.0
+    },
+    "overall_score": 76.7,
+    "all_issues": [
+      {
+        "source": "文案",
+        "content": "缺乏具体的产品或服务信息"
+      },
+      {
+        "source": "文案",
+        "content": "缺少明确的行动号召"
+      },
+      {
+        "source": "图片",
+        "content": "对比度不足"
+      },
+      {
+        "source": "图片",
+        "content": "留白运用不足"
+      },
+      {
+        "source": "视频",
+        "content": "部分转场略显生硬，影响流畅度。"
+      },
+      {
+        "source": "视频",
+        "content": "CTA时机稍显仓促，未能充分引导观众行动。"
+      }
+    ],
+    "all_suggestions": [
+      {
+        "source": "文案",
+        "content": "增加具体的产品或服务信息以增强信息传达的清晰度"
+      },
+      {
+        "source": "文案",
+        "content": "在文案中加入明确的行动号召以提高说服力"
+      },
+      {
+        "source": "图片",
+        "content": "增强对比度"
+      },
+      {
+        "source": "图片",
+        "content": "合理增加留白"
+      },
+      {
+        "source": "视频",
+        "content": "优化转场效果，使场景切换更加自然流畅。"
+      },
+      {
+        "source": "视频",
+        "content": "调整CTA时机和方式，以更好地引导观众采取行动。"
+      }
+    ]
+  }
+}
