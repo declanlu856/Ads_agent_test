@@ -80,7 +80,11 @@ def extract_keyframes(
             "-y", "-loglevel", "warning",
         ]
 
-    subprocess.run(cmd, check=True)
+    result = subprocess.run(cmd, capture_output=True)
+
+    # If scene_detect failed, fall back to uniform sampling
+    if result.returncode != 0 and method == "scene_detect":
+        return extract_keyframes(video_path, max_frames=max_frames, method="uniform")
 
     # Collect extracted frames
     frames = sorted(Path(tmp_dir).glob("frame_*.jpg"))

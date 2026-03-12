@@ -1,0 +1,101 @@
+{
+  "rankings": [
+    {
+      "ad_id": "2016775152294871041",
+      "rank": 1,
+      "predicted_roas_tier": "high",
+      "score_summary": {
+        "text.persuasiveness": 60,
+        "video.emotion_perception": 78
+      },
+      "strengths": [
+        "视频情感感知高",
+        "文案吸引力和品牌一致性强"
+      ],
+      "weaknesses": [
+        "文案说服力稍弱"
+      ],
+      "reasoning": "该广告在视频情感感知和文案吸引力上表现突出，与历史高 ROAS 广告模式匹配。虽然文案说服力稍弱，但整体表现优异。"
+    },
+    {
+      "ad_id": "1976604080565968897",
+      "rank": 2,
+      "predicted_roas_tier": "medium",
+      "score_summary": {
+        "text.persuasiveness": 60,
+        "video.emotion_perception": 70
+      },
+      "strengths": [
+        "文案吸引力和品牌一致性高",
+        "视频视觉内容质量好"
+      ],
+      "weaknesses": [
+        "视频情感感知稍弱"
+      ],
+      "reasoning": "该广告在文案吸引力和视频视觉内容上表现良好，但视频情感感知稍弱，可能导致 ROAS 不如最高的广告。"
+    },
+    {
+      "ad_id": "2008221705057775618",
+      "rank": 3,
+      "predicted_roas_tier": "medium",
+      "score_summary": {
+        "text.persuasiveness": 60,
+        "video.emotion_perception": 65
+      },
+      "strengths": [
+        "文案吸引力高",
+        "视频音频层次好"
+      ],
+      "weaknesses": [
+        "视频情感感知一般"
+      ],
+      "reasoning": "该广告在文案吸引力和视频音频层次上表现良好，但视频情感感知一般，可能导致 ROAS 中等。"
+    },
+    {
+      "ad_id": "2017162524910661634",
+      "rank": 4,
+      "predicted_roas_tier": "medium",
+      "score_summary": {
+        "text.persuasiveness": 50,
+        "video.emotion_perception": 75
+      },
+      "strengths": [
+        "视频情感感知高",
+        "文案品牌一致性强"
+      ],
+      "weaknesses": [
+        "文案说服力较弱"
+      ],
+      "reasoning": "该广告在视频情感感知上表现良好，但文案说服力较弱，可能导致 ROAS 中等。"
+    },
+    {
+      "ad_id": "2009914293813530625",
+      "rank": 5,
+      "predicted_roas_tier": "low",
+      "score_summary": {
+        "text.persuasiveness": 50,
+        "video.emotion_perception": 65
+      },
+      "strengths": [
+        "文案吸引力和品牌一致性高"
+      ],
+      "weaknesses": [
+        "文案说服力和视频情感感知较弱"
+      ],
+      "reasoning": "该广告在文案吸引力上表现良好，但文案说服力和视频情感感知较弱，可能导致 ROAS 较低。"
+    }
+  ],
+  "best_ad_id": "2016775152294871041",
+  "overall_reasoning": "综合分析显示，广告 2016775152294871041 在视频情感感知和文案吸引力上表现最佳，符合高 ROAS 广告的特征，预计其 ROAS 最高。其他广告在不同维度上表现不一，整体 ROAS 预期较低。",
+  "dimension_importance": {
+    "text.persuasiveness": 0.9,
+    "text.attractiveness": 0.85,
+    "video.emotion_perception": 0.8,
+    "text.clarity": 0.75,
+    "video.visual_content": 0.7,
+    "text.language_quality": 0.65,
+    "video.temporal_structure": 0.6,
+    "video.audio_layer": 0.55,
+    "text.brand_consistency": 0.5
+  }
+}

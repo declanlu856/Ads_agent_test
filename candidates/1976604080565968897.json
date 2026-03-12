@@ -1,0 +1,230 @@
+{
+  "text_report": {
+    "section": "文案分析报告",
+    "overall_score": 74.0,
+    "dimensions": {
+      "attractiveness": {
+        "score": 70,
+        "comment": "文案通过强调早期检测的重要性和心力衰竭的潜在风险来吸引注意力，但缺乏强烈的情感共鸣和好奇心缺口。",
+        "level": "acceptable",
+        "sub_scores": {
+          "hook_strength": 75,
+          "emotional_appeal": 65,
+          "curiosity_gap": 70
+        }
+      },
+      "clarity": {
+        "score": 80,
+        "comment": "信息传达较为清晰，核心信息突出，语言简洁易懂，但逻辑上略显简单。",
+        "level": "good",
+        "sub_scores": {
+          "message_focus": 85,
+          "readability": 80,
+          "logical_flow": 75
+        }
+      },
+      "persuasiveness": {
+        "score": 60,
+        "comment": "价值主张明确，但缺乏具体的行动号召和紧迫感。",
+        "level": "acceptable",
+        "sub_scores": {
+          "value_proposition": 70,
+          "cta_effectiveness": 50,
+          "urgency": 60
+        }
+      },
+      "brand_consistency": {
+        "score": 75,
+        "comment": "语调专业统一，与品牌形象匹配，但缺乏明显的差异化。",
+        "level": "good",
+        "sub_scores": {
+          "tone_of_voice": 80,
+          "brand_alignment": 75,
+          "differentiation": 70
+        }
+      },
+      "language_quality": {
+        "score": 85,
+        "comment": "语法和拼写正确，语言简洁，但创意和记忆点稍显不足。",
+        "level": "good",
+        "sub_scores": {
+          "grammar_spelling": 90,
+          "conciseness": 85,
+          "creativity": 80
+        }
+      }
+    },
+    "issues": [
+      "缺乏强烈的情感共鸣和好奇心缺口。",
+      "缺乏具体的行动号召和紧迫感。"
+    ],
+    "suggestions": [
+      "增加情感共鸣的元素，例如通过讲述个人故事。",
+      "加入明确的行动号召和紧迫感，例如限时优惠或免费检测。"
+    ]
+  },
+  "video_report": {
+    "section": "视频分析报告",
+    "overall_score": 78.0,
+    "visual_content": {
+      "score": 85,
+      "comment": "视频整体视觉效果专业可信，色调统一，构图合理。",
+      "level": "good",
+      "sub_scores": {
+        "frame_quality": {
+          "score": 90,
+          "comment": "画面清晰，色彩表现良好。"
+        },
+        "color_usage": {
+          "score": 85,
+          "comment": "色彩风格统一，符合医疗主题的专业性。"
+        },
+        "composition": {
+          "score": 80,
+          "comment": "构图合理，医生形象突出，视觉焦点明确。"
+        },
+        "brand_presentation": {
+          "score": 70,
+          "comment": "缺乏明显的品牌元素呈现。"
+        },
+        "product_display": {
+          "score": 80,
+          "comment": "虽然没有具体产品展示，但医生形象传达了专业性。"
+        }
+      }
+    },
+    "temporal_structure": {
+      "score": 75,
+      "comment": "视频节奏适中，叙事结构清晰，但缺乏明显的高潮部分。",
+      "level": "acceptable",
+      "sub_scores": {
+        "pacing_rhythm": {
+          "score": 80,
+          "comment": "节奏适中，信息传递清晰。"
+        },
+        "narrative_structure": {
+          "score": 70,
+          "comment": "有基本的开头和信息传递，但缺乏高潮和结尾。"
+        },
+        "transition_smoothness": {
+          "score": 75,
+          "comment": "场景切换自然。"
+        },
+        "opening_hook": {
+          "score": 80,
+          "comment": "开头能有效吸引观众注意力。"
+        },
+        "cta_timing": {
+          "score": 70,
+          "comment": "CTA出现合理，但可以更明确。"
+        }
+      }
+    },
+    "audio_layer": {
+      "score": 80,
+      "comment": "音频清晰，语音与画面协调，但缺乏背景音乐。",
+      "level": "good",
+      "sub_scores": {
+        "bgm_fitness": {
+          "score": 60,
+          "comment": "缺乏背景音乐，影响整体氛围。"
+        },
+        "voiceover_clarity": {
+          "score": 90,
+          "comment": "旁白清晰，语速合适。"
+        },
+        "audio_visual_sync": {
+          "score": 85,
+          "comment": "声音与画面节奏协调。"
+        },
+        "volume_balance": {
+          "score": 85,
+          "comment": "音量平衡良好，语音突出。"
+        }
+      }
+    },
+    "emotion_perception": {
+      "score": 70,
+      "comment": "情感引导有限，品牌记忆度不高。",
+      "level": "acceptable",
+      "sub_scores": {
+        "emotional_arc": {
+          "score": 65,
+          "comment": "情感曲线不明显，主要依赖专业形象。"
+        },
+        "brand_recall": {
+          "score": 60,
+          "comment": "品牌记忆度较低，缺乏品牌元素。"
+        },
+        "memorability": {
+          "score": 70,
+          "comment": "医生形象和健康信息有一定记忆点。"
+        },
+        "audience_fit": {
+          "score": 80,
+          "comment": "内容风格适合关注健康的观众。"
+        },
+        "cta_effectiveness": {
+          "score": 75,
+          "comment": "行动号召力适中，信息传递明确。"
+        }
+      }
+    },
+    "issues": [
+      "缺乏明显的品牌元素",
+      "没有背景音乐影响氛围"
+    ],
+    "suggestions": [
+      "增加品牌标识或元素以提高品牌记忆度",
+      "加入背景音乐以增强情感氛围"
+    ]
+  },
+  "summary": {
+    "section": "综合总览",
+    "sections_analyzed": [
+      "文案",
+      "视频"
+    ],
+    "section_scores": {
+      "文案": 74.0,
+      "视频": 78.0
+    },
+    "overall_score": 76.0,
+    "all_issues": [
+      {
+        "source": "文案",
+        "content": "缺乏强烈的情感共鸣和好奇心缺口。"
+      },
+      {
+        "source": "文案",
+        "content": "缺乏具体的行动号召和紧迫感。"
+      },
+      {
+        "source": "视频",
+        "content": "缺乏明显的品牌元素"
+      },
+      {
+        "source": "视频",
+        "content": "没有背景音乐影响氛围"
+      }
+    ],
+    "all_suggestions": [
+      {
+        "source": "文案",
+        "content": "增加情感共鸣的元素，例如通过讲述个人故事。"
+      },
+      {
+        "source": "文案",
+        "content": "加入明确的行动号召和紧迫感，例如限时优惠或免费检测。"
+      },
+      {
+        "source": "视频",
+        "content": "增加品牌标识或元素以提高品牌记忆度"
+      },
+      {
+        "source": "视频",
+        "content": "加入背景音乐以增强情感氛围"
+      }
+    ]
+  }
+}

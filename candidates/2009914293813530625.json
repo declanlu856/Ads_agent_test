@@ -1,0 +1,230 @@
+{
+  "text_report": {
+    "section": "文案分析报告",
+    "overall_score": 66.0,
+    "dimensions": {
+      "attractiveness": {
+        "score": 65,
+        "comment": "文案开头直接指出心脏衰竭的早期症状容易被忽视，具有一定的吸引力，但缺乏情感共鸣和强烈的好奇心缺口。",
+        "level": "acceptable",
+        "sub_scores": {
+          "hook_strength": 70,
+          "emotional_appeal": 60,
+          "curiosity_gap": 65
+        }
+      },
+      "clarity": {
+        "score": 75,
+        "comment": "信息传达较为清晰，指出心脏衰竭的早期症状容易被忽视，但缺乏更具体的信息。",
+        "level": "good",
+        "sub_scores": {
+          "message_focus": 80,
+          "readability": 75,
+          "logical_flow": 70
+        }
+      },
+      "persuasiveness": {
+        "score": 50,
+        "comment": "文案缺乏明确的价值主张和行动号召，紧迫感不强。",
+        "level": "poor",
+        "sub_scores": {
+          "value_proposition": 50,
+          "cta_effectiveness": 45,
+          "urgency": 55
+        }
+      },
+      "brand_consistency": {
+        "score": 60,
+        "comment": "语调较为统一，但缺乏品牌的差异化和明确的品牌形象。",
+        "level": "acceptable",
+        "sub_scores": {
+          "tone_of_voice": 65,
+          "brand_alignment": 60,
+          "differentiation": 55
+        }
+      },
+      "language_quality": {
+        "score": 80,
+        "comment": "语法和拼写正确，语言简洁，但缺乏创意。",
+        "level": "good",
+        "sub_scores": {
+          "grammar_spelling": 85,
+          "conciseness": 80,
+          "creativity": 75
+        }
+      }
+    },
+    "issues": [
+      "缺乏明确的行动号召。",
+      "缺乏情感共鸣和强烈的好奇心缺口。"
+    ],
+    "suggestions": [
+      "增加一个明确的行动号召，例如建议读者进行健康检查。",
+      "通过增加情感化的语言或数据来增强情感共鸣。"
+    ]
+  },
+  "video_report": {
+    "section": "视频分析报告",
+    "overall_score": 72.0,
+    "visual_content": {
+      "score": 75,
+      "comment": "画面质量和色彩运用较好，但缺乏品牌元素的清晰呈现。",
+      "level": "acceptable",
+      "sub_scores": {
+        "frame_quality": {
+          "score": 80,
+          "comment": "关键帧清晰，色彩表现明亮，符合健康主题。"
+        },
+        "color_usage": {
+          "score": 85,
+          "comment": "色彩风格统一，明亮的色调契合健康主题。"
+        },
+        "composition": {
+          "score": 70,
+          "comment": "构图合理，但视觉焦点不够明确，信息传达稍显模糊。"
+        },
+        "brand_presentation": {
+          "score": 50,
+          "comment": "缺乏明显的品牌元素展示，品牌识别度不高。"
+        },
+        "product_display": {
+          "score": 60,
+          "comment": "没有明确的产品展示，主要聚焦于健康信息。"
+        }
+      }
+    },
+    "temporal_structure": {
+      "score": 70,
+      "comment": "节奏和叙事结构合理，但缺乏明显的高潮和结尾。",
+      "level": "acceptable",
+      "sub_scores": {
+        "pacing_rhythm": {
+          "score": 75,
+          "comment": "节奏适中，能够保持观众的注意力。"
+        },
+        "narrative_structure": {
+          "score": 65,
+          "comment": "叙事结构简单，缺乏明显的高潮和结尾。"
+        },
+        "transition_smoothness": {
+          "score": 70,
+          "comment": "场景切换自然，但略显单调。"
+        },
+        "opening_hook": {
+          "score": 80,
+          "comment": "开头能够有效吸引观众注意力。"
+        },
+        "cta_timing": {
+          "score": 60,
+          "comment": "CTA 出现较晚，可能影响观众的行动动机。"
+        }
+      }
+    },
+    "audio_layer": {
+      "score": 80,
+      "comment": "音频清晰，语音与画面协调，但缺乏背景音乐。",
+      "level": "good",
+      "sub_scores": {
+        "bgm_fitness": {
+          "score": 50,
+          "comment": "缺乏背景音乐，音效单一。"
+        },
+        "voiceover_clarity": {
+          "score": 90,
+          "comment": "旁白清晰，语速适中。"
+        },
+        "audio_visual_sync": {
+          "score": 85,
+          "comment": "音画同步良好，协调一致。"
+        },
+        "volume_balance": {
+          "score": 95,
+          "comment": "音量平衡良好，语音清晰可辨。"
+        }
+      }
+    },
+    "emotion_perception": {
+      "score": 65,
+      "comment": "情感引导较弱，品牌记忆度不高。",
+      "level": "acceptable",
+      "sub_scores": {
+        "emotional_arc": {
+          "score": 60,
+          "comment": "情感曲线不明显，缺乏情感高潮。"
+        },
+        "brand_recall": {
+          "score": 50,
+          "comment": "品牌记忆度较低，缺乏品牌元素。"
+        },
+        "memorability": {
+          "score": 70,
+          "comment": "健康信息引人注意，但缺乏令人印象深刻的画面或台词。"
+        },
+        "audience_fit": {
+          "score": 75,
+          "comment": "内容风格适合关注健康的观众。"
+        },
+        "cta_effectiveness": {
+          "score": 65,
+          "comment": "CTA 效果一般，可能未能有效促使观众采取行动。"
+        }
+      }
+    },
+    "issues": [
+      "缺乏明显的品牌元素和产品展示。",
+      "情感引导和品牌记忆度不够强。"
+    ],
+    "suggestions": [
+      "增加品牌元素的展示，提高品牌识别度。",
+      "在广告中加入背景音乐，以增强情感引导。"
+    ]
+  },
+  "summary": {
+    "section": "综合总览",
+    "sections_analyzed": [
+      "文案",
+      "视频"
+    ],
+    "section_scores": {
+      "文案": 66.0,
+      "视频": 72.0
+    },
+    "overall_score": 69.0,
+    "all_issues": [
+      {
+        "source": "文案",
+        "content": "缺乏明确的行动号召。"
+      },
+      {
+        "source": "文案",
+        "content": "缺乏情感共鸣和强烈的好奇心缺口。"
+      },
+      {
+        "source": "视频",
+        "content": "缺乏明显的品牌元素和产品展示。"
+      },
+      {
+        "source": "视频",
+        "content": "情感引导和品牌记忆度不够强。"
+      }
+    ],
+    "all_suggestions": [
+      {
+        "source": "文案",
+        "content": "增加一个明确的行动号召，例如建议读者进行健康检查。"
+      },
+      {
+        "source": "文案",
+        "content": "通过增加情感化的语言或数据来增强情感共鸣。"
+      },
+      {
+        "source": "视频",
+        "content": "增加品牌元素的展示，提高品牌识别度。"
+      },
+      {
+        "source": "视频",
+        "content": "在广告中加入背景音乐，以增强情感引导。"
+      }
+    ]
+  }
+}
